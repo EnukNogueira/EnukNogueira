@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="170" viewBox="0 0 840 170" role="img" aria-labelledby="titulo descricao">
+  <title id="titulo">Enuk Nogueira | Dados e BI</title>
+  <desc id="descricao">Banner escuro inspirado em ficção científica, com uma órbita animada.</desc>
+  <defs>
+    <linearGradient id="fundo" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#14182B"/><stop offset="1" stop-color="#201B35"/>
+    </linearGradient>
+    <linearGradient id="sinal"><stop stop-color="#FF9F83"/><stop offset="1" stop-color="#C8A9FF"/></linearGradient>
+    <pattern id="grade" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0H0V22" fill="none" stroke="#CBC4EC" stroke-opacity=".10"/>
+    </pattern>
+  </defs>
+  <style>
+    .orbita { transform-origin: 707px 85px; animation: voltar 11s linear infinite; }
+    .sinal { transform-origin: 707px 85px; animation: pulsar 3.8s ease-in-out infinite; }
+    @keyframes voltar { to { transform: rotate(360deg); } }
+    @keyframes pulsar { 50% { transform: scale(1.14); opacity: .65; } }
+    @media (prefers-reduced-motion: reduce) { .orbita, .sinal { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="838" height="168" rx="22" fill="url(#fundo)" stroke="#504567"/>
+  <path d="M615 2h202a21 21 0 0 1 21 21v124a21 21 0 0 1-21 21H615z" fill="url(#grade)"/>
+  <path d="M39 36h29" stroke="url(#sinal)" stroke-width="3" stroke-linecap="round"/>
+  <g font-family="ui-monospace, monospace">
+    <text x="80" y="40" fill="#F0B8A6" font-size="13" letter-spacing="2.6">PORTFÓLIO / DADOS E BI</text>
+    <text x="38" y="130" fill="#D1C7F2" font-size="17">Python  /  SQL  /  Power BI</text>
+  </g>
+  <text x="36" y="96" fill="#FAF7FF" font-family="system-ui, sans-serif" font-size="48" font-weight="750" letter-spacing="-1.6">Enuk Nogueira</text>
+  <g fill="none">
+    <circle cx="707" cy="85" r="57" stroke="#70648C" stroke-dasharray="2 8"/>
+    <circle cx="707" cy="85" r="42" stroke="#8B719C" stroke-opacity=".65"/>
+    <path d="M676 117l61-63M663 85h88M707 41v88" stroke="#716189" stroke-opacity=".48"/>
+  </g>
+  <g class="orbita">
+    <path d="M707 28a57 57 0 0 1 45 22" fill="none" stroke="url(#sinal)" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="752" cy="50" r="4" fill="#FFAA92"/>
+  </g>
+  <g class="sinal">
+    <circle cx="707" cy="85" r="16" fill="#C8A9FF" opacity=".14"/>
+    <path d="m707 73 12 12-12 12-12-12z" fill="url(#sinal)"/>
+  </g>
+  <g fill="#E7D8FF" opacity=".72"><circle cx="629" cy="47" r="2"/><circle cx="778" cy="120" r="2"/><circle cx="793" cy="55" r="1.5"/><circle cx="647" cy="132" r="1.5"/></g>
+</svg>
