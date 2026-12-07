@@ -4,7 +4,7 @@
 
 Estudo Big Data e Inteligência Analítica na PUCPR e busco estágio em **Análise de Dados ou BI**. Trabalho nos meus projetos com Python, SQL e Power BI.
 
-Antes de ir pra dados, trabalhei com manutenção elétrica industrial. O que mais me interessava era entender por que uma falha acontecia. Levei essa curiosidade pro meu projeto de baterias: queria ver o que muda de uma bateria pra outra conforme os ciclos passam.
+Na manutenção elétrica industrial, quando um equipamento falhava, eu começava pelas medições e pelo histórico da máquina. Depois, testava uma hipótese de cada vez pra entender a causa. É essa prática que levo pra análise de dados: confiro de onde vêm os números, investigo o que saiu do padrão e vejo se a primeira explicação se sustenta.
 
 [Meu portfólio](https://enuknogueira.github.io/) · [LinkedIn](https://www.linkedin.com/in/enuknogueira/) · [Todos os repositórios](https://github.com/EnukNogueira?tab=repositories)
 
@@ -14,4 +14,4 @@ Antes de ir pra dados, trabalhei com manutenção elétrica industrial. O que ma
 - **[Análise da Steam](https://github.com/EnukNogueira/analise-steam)** · Separei a limpeza da análise em dois notebooks. Comparei preços, gêneros e avaliações em Python e tratei o volume de avaliações como sinal de engajamento, não como número de vendas.
 - **[Forza Horizon em SQL](https://github.com/EnukNogueira/forza-horizon-sql-database)** · Modelei marcas e carros em SQLite e usei consultas com `JOIN` pra cruzar os dados.
 
-Se quiser ver como trabalho com Java, o **[Omni Finance Engine](https://github.com/EnukNogueira/omni-finance-engine)** é um projeto da faculdade que ampliei com simulações e consulta de cotações. Também separo [anotações e exercícios](https://github.com/EnukNogueira/meus-estudos-tecnologia) dos projetos de portfólio.
+Separo [anotações e exercícios](https://github.com/EnukNogueira/meus-estudos-tecnologia) dos projetos de portfólio.
