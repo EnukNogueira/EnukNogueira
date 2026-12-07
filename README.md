@@ -2,9 +2,9 @@
   <img src="https://raw.githubusercontent.com/EnukNogueira/EnukNogueira/main/profile-header-orbita.svg" alt="Enuk Nogueira | Dados e BI. Capa animada com um planeta gravado, anéis e um ponto em órbita." width="900" />
 </p>
 
-Estudo Big Data e Inteligência Analítica na PUCPR e busco estágio em **Análise de Dados ou BI**. Trabalho nos meus projetos com Python, SQL e Power BI.
+Sou estudante de Big Data e Inteligência Analítica na PUCPR e busco estágio em **Análise de Dados ou Business Intelligence (BI)**. Desenvolvo projetos com Python, SQL e Power BI, com foco em tratamento de dados, análise exploratória e visualização de resultados.
 
-Na manutenção elétrica industrial, o que eu mais gostava era investigar por que um equipamento falhava. Eu comparava medições, consultava o histórico e testava uma hipótese por vez. Escolhi análise e ciência de dados porque quero fazer mais desse tipo de trabalho: entender por que um padrão aparece, verificar se a primeira explicação faz sentido e usar o que encontro pra orientar decisões.
+Minha experiência em manutenção elétrica industrial é a base da minha transição para a área de dados. No diagnóstico de falhas, comparava medições, consultava históricos de manutenção e testava hipóteses. Hoje, aplico esse mesmo método para investigar padrões, verificar resultados e comunicar conclusões.
 
 [Meu portfólio](https://enuknogueira.github.io/) · [LinkedIn](https://www.linkedin.com/in/enuknogueira/) · [Todos os repositórios](https://github.com/EnukNogueira?tab=repositories)
 
