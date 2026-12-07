@@ -1,42 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="170" viewBox="0 0 840 170" role="img" aria-labelledby="titulo descricao">
-  <title id="titulo">Enuk Nogueira | Dados e BI</title>
-  <desc id="descricao">Banner escuro inspirado em ficção científica, com uma órbita animada.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="288" viewBox="0 0 900 288" role="img" aria-labelledby="nome legenda">
+  <title id="nome">Enuk Nogueira, portfólio de dados</title>
+  <desc id="legenda">Capa preta com letras em marfim e gravura de um planeta com anéis em cobre. Um ponto percorre a órbita lentamente.</desc>
   <defs>
-    <linearGradient id="fundo" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#14182B"/><stop offset="1" stop-color="#201B35"/>
-    </linearGradient>
-    <linearGradient id="sinal"><stop stop-color="#FF9F83"/><stop offset="1" stop-color="#C8A9FF"/></linearGradient>
-    <pattern id="grade" width="22" height="22" patternUnits="userSpaceOnUse">
-      <path d="M22 0H0V22" fill="none" stroke="#CBC4EC" stroke-opacity=".10"/>
+    <clipPath id="disco"><circle r="64"/></clipPath>
+    <pattern id="trama" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 4L4 0" stroke="#15110e" stroke-width=".6" opacity=".62"/>
     </pattern>
   </defs>
   <style>
-    .orbita { transform-origin: 707px 85px; animation: voltar 11s linear infinite; }
-    .sinal { transform-origin: 707px 85px; animation: pulsar 3.8s ease-in-out infinite; }
-    @keyframes voltar { to { transform: rotate(360deg); } }
-    @keyframes pulsar { 50% { transform: scale(1.14); opacity: .65; } }
-    @media (prefers-reduced-motion: reduce) { .orbita, .sinal { animation: none; } }
+    .fixo { display: none; }
+    @media (prefers-reduced-motion: reduce) { .movel { display: none; } .fixo { display: inline; } }
   </style>
-  <rect x="1" y="1" width="838" height="168" rx="22" fill="url(#fundo)" stroke="#504567"/>
-  <path d="M615 2h202a21 21 0 0 1 21 21v124a21 21 0 0 1-21 21H615z" fill="url(#grade)"/>
-  <path d="M39 36h29" stroke="url(#sinal)" stroke-width="3" stroke-linecap="round"/>
-  <g font-family="ui-monospace, monospace">
-    <text x="80" y="40" fill="#F0B8A6" font-size="13" letter-spacing="2.6">PORTFÓLIO / DADOS E BI</text>
-    <text x="38" y="130" fill="#D1C7F2" font-size="17">Python  /  SQL  /  Power BI</text>
+  <path fill="#0d0c0b" d="M0 0h900v288H0z"/>
+  <path fill="none" stroke="#5b5043" d="M42 47.5h815m-815 191h815"/>
+  <path fill="#b45f44" d="M42 47h47v2H42z"/>
+  <g fill="#e9ddc1" font-family="'Arial Black', 'DejaVu Sans', sans-serif" font-weight="900">
+    <text x="38" y="131" font-size="92" textLength="294" lengthAdjust="spacingAndGlyphs">ENUK</text>
+    <text x="38" y="220" font-size="101" textLength="503" lengthAdjust="spacingAndGlyphs">NOGUEIRA</text>
   </g>
-  <text x="36" y="96" fill="#FAF7FF" font-family="system-ui, sans-serif" font-size="48" font-weight="750" letter-spacing="-1.6">Enuk Nogueira</text>
-  <g fill="none">
-    <circle cx="707" cy="85" r="57" stroke="#70648C" stroke-dasharray="2 8"/>
-    <circle cx="707" cy="85" r="42" stroke="#8B719C" stroke-opacity=".65"/>
-    <path d="M676 117l61-63M663 85h88M707 41v88" stroke="#716189" stroke-opacity=".48"/>
+  <g font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="3.3">
+    <text x="42" y="34" fill="#c4b8a1">PORTFÓLIO</text>
+    <text x="42" y="263" fill="#d4c9b0">ANÁLISE DE DADOS E BI</text>
   </g>
-  <g class="orbita">
-    <path d="M707 28a57 57 0 0 1 45 22" fill="none" stroke="url(#sinal)" stroke-width="2" stroke-linecap="round"/>
-    <circle cx="752" cy="50" r="4" fill="#FFAA92"/>
+  <g transform="translate(712 144)">
+    <g fill="none" stroke="#a69780" stroke-width=".75" opacity=".44"><path d="M0.0 -107.0L0.0 -123.0"/><path d="M12.8 -97.2L13.6 -103.1"/><path d="M25.4 -94.7L26.9 -100.5"/><path d="M37.5 -90.5L39.8 -96.1"/><path d="M49.0 -84.9L57.0 -98.7"/><path d="M65.1 -84.9L68.8 -89.6"/><path d="M69.3 -69.3L73.5 -73.5"/><path d="M77.7 -59.7L82.5 -63.3"/><path d="M84.9 -49.0L98.7 -57.0"/><path d="M90.5 -37.5L96.1 -39.8"/><path d="M103.4 -27.7L109.1 -29.2"/><path d="M97.2 -12.8L103.1 -13.6"/><path d="M98.0 0.0L114.0 0.0"/><path d="M97.2 12.8L103.1 13.6"/><path d="M94.7 25.4L100.5 26.9"/><path d="M98.9 40.9L104.4 43.2"/><path d="M84.9 49.0L98.7 57.0"/><path d="M77.7 59.7L82.5 63.3"/><path d="M69.3 69.3L73.5 73.5"/><path d="M59.7 77.7L63.3 82.5"/><path d="M53.5 92.7L61.5 106.5"/><path d="M37.5 90.5L39.8 96.1"/><path d="M25.4 94.7L26.9 100.5"/><path d="M12.8 97.2L13.6 103.1"/><path d="M0.0 98.0L0.0 114.0"/><path d="M-14.0 106.1L-14.7 112.0"/><path d="M-25.4 94.7L-26.9 100.5"/><path d="M-37.5 90.5L-39.8 96.1"/><path d="M-49.0 84.9L-57.0 98.7"/><path d="M-59.7 77.7L-63.3 82.5"/><path d="M-75.7 75.7L-79.9 79.9"/><path d="M-77.7 59.7L-82.5 63.3"/><path d="M-84.9 49.0L-98.7 57.0"/><path d="M-90.5 37.5L-96.1 39.8"/><path d="M-94.7 25.4L-100.5 26.9"/><path d="M-106.1 14.0L-112.0 14.7"/><path d="M-98.0 0.0L-114.0 0.0"/><path d="M-97.2 -12.8L-103.1 -13.6"/><path d="M-94.7 -25.4L-100.5 -26.9"/><path d="M-90.5 -37.5L-96.1 -39.8"/><path d="M-92.7 -53.5L-106.5 -61.5"/><path d="M-77.7 -59.7L-82.5 -63.3"/><path d="M-69.3 -69.3L-73.5 -73.5"/><path d="M-59.7 -77.7L-63.3 -82.5"/><path d="M-49.0 -84.9L-57.0 -98.7"/><path d="M-40.9 -98.9L-43.2 -104.4"/><path d="M-25.4 -94.7L-26.9 -100.5"/><path d="M-12.8 -97.2L-13.6 -103.1"/></g>
+    <g transform="rotate(-26)" fill="none">
+      <ellipse rx="135" ry="36" stroke="#896b53" stroke-width="1.1"/>
+      <ellipse rx="122" ry="30" stroke="#b45f44" stroke-width=".8" opacity=".7"/>
+    </g>
+    <circle r="64" fill="#d5c4a1"/>
+    <g clip-path="url(#disco)">
+      <path fill="#aa553e" d="M-72-34Q-19-46 39-28T77-13l-1 14Q44-12 2-19T-74-13zm2 54Q-20 9 25 21t51 13v21Q44 41 9 38t-77 7z"/>
+      <path fill="#47362b" d="M-69 5q43-17 92-1t53 10v6Q37 9 9 9t-79 9zM-79 53q62-18 109 3t49 9v16H-80z" opacity=".88"/>
+      <path fill="none" stroke="#211913" stroke-width=".8" d="M-67-48q36-8 79 4t57 2M-75-39q38-9 79 3t66 6M-73-26q50-14 92 2t60 9M-72-8q54-14 98 1t49 10M-71 24q49-14 87-4t57 17M-69 42q40-13 86-2t51 16M-66 52q42-15 78-2t52 13"/>
+      <path fill="url(#trama)" d="M42-66a72 72 0 0 1-64 131h87V-66z"/>
+      <path fill="#211913" opacity=".37" d="M44-64c28 53-4 107-63 129h88V-65z"/>
+      <path fill="none" stroke="#f1e0b8" stroke-opacity=".46" d="M-68-12q35-13 74-6t59 16M-62 37q33-11 63-4t63 20"/>
+    </g>
+    <circle r="64" fill="none" stroke="#e4d4af" stroke-width="1"/>
+    <g transform="rotate(-26)">
+      <path fill="none" stroke="#16100d" stroke-width="5" d="M-135 0A135 36 0 0 0 135 0"/>
+      <path fill="none" stroke="#c6a180" stroke-width="1.4" d="M-135 0A135 36 0 0 0 135 0"/>
+      <path fill="none" stroke="#a95841" stroke-width=".85" d="M-122 0A122 30 0 0 0 122 0"/>
+      <g class="movel"><circle r="4" fill="#0d0c0b"/><circle r="2.6" fill="#efcf9b"/>
+        <animateMotion dur="16s" repeatCount="indefinite" path="M135 0A135 36 0 0 1-135 0A135 36 0 0 1 135 0"/>
+      </g>
+      <circle class="fixo" cx="135" r="2.6" fill="#efcf9b"/>
+    </g>
+    <path fill="none" stroke="#ddc9a5" d="M-100-65h12m-6-6v12M104-75h10m-5-5v10M81 79h10m-5-5v10"/>
+    <circle cx="69" cy="-84" r="1.4" fill="#b45f44"/>
+    <circle cx="-106" cy="60" r="1.5" fill="#c5ac86"/>
   </g>
-  <g class="sinal">
-    <circle cx="707" cy="85" r="16" fill="#C8A9FF" opacity=".14"/>
-    <path d="m707 73 12 12-12 12-12-12z" fill="url(#sinal)"/>
-  </g>
-  <g fill="#E7D8FF" opacity=".72"><circle cx="629" cy="47" r="2"/><circle cx="778" cy="120" r="2"/><circle cx="793" cy="55" r="1.5"/><circle cx="647" cy="132" r="1.5"/></g>
 </svg>
