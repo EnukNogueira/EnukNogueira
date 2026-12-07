@@ -10,6 +10,7 @@ Na manutenção elétrica industrial, o que eu mais gostava era investigar por q
 
 ## Por onde começar
 
+- **[NASA Battery](https://github.com/EnukNogueira/nasa-battery)** · Analisei como a capacidade das baterias de íon-lítio muda a cada ciclo de descarga e comparei modelos pra estimar essa capacidade. Separei as baterias de treino e teste pra avaliar os modelos em baterias que eles ainda não tinham visto.
 - **[Análise da Steam](https://github.com/EnukNogueira/analise-steam)** · Separei a limpeza da análise em dois notebooks. Comparei preços, gêneros e avaliações em Python e tratei o volume de avaliações como sinal de engajamento, não como número de vendas.
 - **[Forza Horizon em SQL](https://github.com/EnukNogueira/forza-horizon-sql-database)** · Modelei marcas e carros em SQLite e usei consultas com `JOIN` pra cruzar os dados.
 
