@@ -1,23 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="288" viewBox="0 0 900 288" role="img" aria-labelledby="nome legenda">
   <title id="nome">Enuk Nogueira, portfólio de dados</title>
-  <desc id="legenda">Letras em marfim e um planeta gravado em cobre sobre fundo transparente. A composição traz um mapa estelar de Fundação, molduras de Recursão, uma porta de Matéria Escura, as dunas de Arrakis e a cidade chuvosa de Blade Runner. Um ponto percorre a órbita lentamente.</desc>
+  <desc id="legenda">Capa animada em marfim e cobre sobre fundo transparente. Um feixe percorre portais encaixados, entre uma paisagem de dunas e uma cidade chuvosa.</desc>
   <defs>
-    <clipPath id="disco"><circle r="64"/></clipPath>
-    <pattern id="trama" width="4" height="4" patternUnits="userSpaceOnUse">
-      <path d="M0 4L4 0" stroke="#15110e" stroke-width=".6" opacity=".62"/>
+    <linearGradient id="metal" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop stop-color="#795848"/><stop offset=".48" stop-color="#4c3732"/><stop offset="1" stop-color="#372a29"/>
+    </linearGradient>
+    <linearGradient id="limiar" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+      <stop stop-color="#15181e"/><stop offset=".55" stop-color="#30252c"/><stop offset="1" stop-color="#634139"/>
+    </linearGradient>
+    <linearGradient id="luz" x2="0%" y2="100%">
+      <stop stop-color="#ffe3b1"/><stop offset="1" stop-color="#d17e4a"/>
+    </linearGradient>
+    <linearGradient id="areia" x2="0%" y2="100%">
+      <stop stop-color="#ba8054" stop-opacity=".25"/><stop offset="1" stop-color="#ba8054" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="hachura" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 4 4 0" stroke="#211917" stroke-width=".55"/>
     </pattern>
+    <clipPath id="cena"><rect x="0" y="42" width="298" height="152"/></clipPath>
+    <clipPath id="vao"><path d="M84 174V82l32-27h64l10 9v110z"/></clipPath>
   </defs>
   <style>
-    .fixo { display: none; }
     @media (prefers-color-scheme: light) {
       .titulo { fill: #33251d; }
       .rotulo { fill: #574235; }
-      .mapa { stroke: #705344; opacity: .67; }
-      .cidade { fill: #493d39; }
-      .chuva { stroke: #496774; }
-      .colofao { fill: #5e493a; }
+      .mapa { stroke: #705344; }
+      .cidade { fill: #534a46; }
+      .chuva { stroke: #476a77; }
     }
-    @media (prefers-reduced-motion: reduce) { .movel { display: none; } .fixo { display: inline; } }
+    @media (prefers-reduced-motion: reduce) { .movel { display: none; } }
   </style>
   <path fill="none" stroke="#5b5043" d="M42 47.5h815m-815 191h815"/>
   <path fill="#b45f44" d="M42 47h47v2H42z"/>
@@ -29,53 +40,77 @@
     <text class="rotulo" x="42" y="34" fill="#c4b8a1">PORTFÓLIO</text>
     <text class="rotulo" x="42" y="263" fill="#d4c9b0">ANÁLISE DE DADOS E BI</text>
   </g>
-  <text class="colofao" x="857" y="263" text-anchor="end" fill="#b7a58f"
-        font-family="system-ui, sans-serif" font-size="10" letter-spacing="1">FUNDAÇÃO · RECURSÃO · MATÉRIA ESCURA · DUNA · BLADE RUNNER</text>
-  <g transform="translate(712 144)">
-    <!-- Blade Runner: a cidade e a chuva ficam abaixo do mapa estelar. -->
-    <g transform="translate(0 83)">
-      <path class="cidade" fill="#76685f" opacity=".40"
-            d="M-143 4v-11h8v9h5v-16h7v-5h8v21h5v-9h7v9h7v-26h5v-9h10v9h5V3h8v-12h12V3h6v-6h10v7h8v-10H7V4h18v-8h17v8h11v-17h9V4h5v-29h9v-7h5v7h5V4h7v-17h9V4h6v-21h7v-6h12V4h5v-10h6V4z"/>
-      <path fill="none" stroke="#cf7952" stroke-width="1.2" opacity=".88"
-            d="M-119-14h2m28-9h3m-3 4h3m-3 4h3m159-7h4m-4 4h4m-4 4h4m39-1h3"/>
-      <path class="chuva" fill="none" stroke="#83adba" stroke-width=".75" opacity=".52"
-            d="M-138-27l-3 8m15-15l-2 5m34-15l-2 5m208-6l-4 10m17-10l-3 9m18 0l-2 5M-138 7h18m231 0h21m-56 3h12"/>
+  <g transform="translate(559 42)">
+    <g class="mapa" fill="none" stroke="#a89277" stroke-width=".65" opacity=".52">
+      <path d="M6 120h21m-10-10v20M251 26h19m-10-9v18M115 14h13m-6-6v12M283 65h11m-5.5-5.5v11"/>
+      <path stroke-dasharray="2 4" d="M17 120 122 14l138 12 28 39"/>
+      <path d="M31 140 126 51m-92 1h31m-37 5h15m205 90h38m-28 6h21"/>
+      <circle cx="48" cy="89" r="1.9" fill="#b99469"/>
+      <circle cx="208" cy="22" r="1.4" fill="#b99469"/>
     </g>
-    <!-- Recursão: uma moldura volta sobre si mesma. Matéria Escura: a última porta escura. -->
-    <g transform="translate(-112 -55) rotate(-12)">
-      <path fill="none" stroke="#bc9572" stroke-width=".85" opacity=".85" d="M0 29V0h25v29M4 27V4h17v23M8 26V8h9v18"/>
-      <path d="M11 12h4v13h-4z" fill="#29252a" stroke="#92a6ad" stroke-width=".7"/>
-      <path d="M12.4 18.5h1" stroke="#efcf9b" stroke-width=".85"/>
+    <g fill="none" stroke="#b6a58c" stroke-width=".75" opacity=".44">
+      <path d="M139 23V11m12 11 1-9m12 10 3-13m10 15 4-8m10 9 6-10m6 15 5-7m9 15 8-9m-1 18 5-4m2 15 10-5M127 24l-2-9m-8 11-5-13m-5 18-5-7m-5 12-9-9m1 16-6-4m-2 12-10-5m4 12-7-2"/>
+      <path d="M121 30q34-14 68 0m-71-4q35-16 74 0" stroke-dasharray="2 2.8"/>
     </g>
-    <g class="mapa" fill="none" stroke="#a69780" stroke-width=".75" opacity=".56"><path d="M0.0 -107.0L0.0 -123.0"/><path d="M12.8 -97.2L13.6 -103.1"/><path d="M25.4 -94.7L26.9 -100.5"/><path d="M37.5 -90.5L39.8 -96.1"/><path d="M49.0 -84.9L57.0 -98.7"/><path d="M65.1 -84.9L68.8 -89.6"/><path d="M69.3 -69.3L73.5 -73.5"/><path d="M77.7 -59.7L82.5 -63.3"/><path d="M84.9 -49.0L98.7 -57.0"/><path d="M90.5 -37.5L96.1 -39.8"/><path d="M103.4 -27.7L109.1 -29.2"/><path d="M97.2 -12.8L103.1 -13.6"/><path d="M98.0 0.0L114.0 0.0"/><path d="M97.2 12.8L103.1 13.6"/><path d="M94.7 25.4L100.5 26.9"/><path d="M98.9 40.9L104.4 43.2"/><path d="M84.9 49.0L98.7 57.0"/><path d="M77.7 59.7L82.5 63.3"/><path d="M69.3 69.3L73.5 73.5"/><path d="M59.7 77.7L63.3 82.5"/><path d="M53.5 92.7L61.5 106.5"/><path d="M37.5 90.5L39.8 96.1"/><path d="M25.4 94.7L26.9 100.5"/><path d="M12.8 97.2L13.6 103.1"/><path d="M0.0 98.0L0.0 114.0"/><path d="M-14.0 106.1L-14.7 112.0"/><path d="M-25.4 94.7L-26.9 100.5"/><path d="M-37.5 90.5L-39.8 96.1"/><path d="M-49.0 84.9L-57.0 98.7"/><path d="M-59.7 77.7L-63.3 82.5"/><path d="M-75.7 75.7L-79.9 79.9"/><path d="M-77.7 59.7L-82.5 63.3"/><path d="M-84.9 49.0L-98.7 57.0"/><path d="M-90.5 37.5L-96.1 39.8"/><path d="M-94.7 25.4L-100.5 26.9"/><path d="M-106.1 14.0L-112.0 14.7"/><path d="M-98.0 0.0L-114.0 0.0"/><path d="M-97.2 -12.8L-103.1 -13.6"/><path d="M-94.7 -25.4L-100.5 -26.9"/><path d="M-90.5 -37.5L-96.1 -39.8"/><path d="M-92.7 -53.5L-106.5 -61.5"/><path d="M-77.7 -59.7L-82.5 -63.3"/><path d="M-69.3 -69.3L-73.5 -73.5"/><path d="M-59.7 -77.7L-63.3 -82.5"/><path d="M-49.0 -84.9L-57.0 -98.7"/><path d="M-40.9 -98.9L-43.2 -104.4"/><path d="M-25.4 -94.7L-26.9 -100.5"/><path d="M-12.8 -97.2L-13.6 -103.1"/></g>
-    <g transform="rotate(-26)" fill="none">
-      <ellipse rx="135" ry="36" stroke="#896b53" stroke-width="1.1"/>
-      <ellipse rx="122" ry="30" stroke="#b45f44" stroke-width=".8" opacity=".7"/>
-    </g>
-    <!-- Fundação: escala radial. Duna: o disco de Arrakis em linhas de gravura. -->
-    <circle r="64" fill="#d5c4a1"/>
-    <g clip-path="url(#disco)">
-      <path fill="#aa553e" d="M-72-34Q-19-46 39-28T77-13l-1 14Q44-12 2-19T-74-13zm2 54Q-20 9 25 21t51 13v21Q44 41 9 38t-77 7z"/>
-      <path fill="#47362b" d="M-69 5q43-17 92-1t53 10v6Q37 9 9 9t-79 9zM-79 53q62-18 109 3t49 9v16H-80z" opacity=".88"/>
-      <path fill="none" stroke="#211913" stroke-width=".8" d="M-67-48q36-8 79 4t57 2M-75-39q38-9 79 3t66 6M-73-26q50-14 92 2t60 9M-72-8q54-14 98 1t49 10M-71 24q49-14 87-4t57 17M-69 42q40-13 86-2t51 16M-66 52q42-15 78-2t52 13"/>
-      <path fill="url(#trama)" d="M42-66a72 72 0 0 1-64 131h87V-66z"/>
-      <path fill="#211913" opacity=".37" d="M44-64c28 53-4 107-63 129h88V-65z"/>
-      <path fill="none" stroke="#f1e0b8" stroke-opacity=".46" d="M-68-12q35-13 74-6t59 16M-62 37q33-11 63-4t63 20"/>
-      <path fill="#a76a46" opacity=".77" d="M-65 36q25 1 43-15 11-9 32-2-16 0-31 12-19 16-44 17zm24 29q23-15 49-20 27-5 53-20l5 30V67z"/>
-      <path fill="none" stroke="#f3db9e" opacity=".8" stroke-width="1.05" d="M-62 37q23 4 42-12 14-12 30-6m-68 27q25 0 43-15 11-9 23-10m-53 39q20-11 43-15 23-4 47-14m-35 24q26-5 46-17"/>
-    </g>
-    <circle r="64" fill="none" stroke="#e4d4af" stroke-width="1"/>
-    <g transform="rotate(-26)">
-      <path fill="none" stroke="#16100d" stroke-width="5" d="M-135 0A135 36 0 0 0 135 0"/>
-      <path fill="none" stroke="#c6a180" stroke-width="1.4" d="M-135 0A135 36 0 0 0 135 0"/>
-      <path fill="none" stroke="#a95841" stroke-width=".85" d="M-122 0A122 30 0 0 0 122 0"/>
-      <g class="movel"><circle r="4" fill="#0d0c0b"/><circle r="2.6" fill="#efcf9b"/>
-        <animateMotion dur="16s" repeatCount="indefinite" path="M135 0A135 36 0 0 1-135 0A135 36 0 0 1 135 0"/>
+    <g clip-path="url(#cena)">
+      <path class="cidade" fill="#5f596f" opacity=".55" d="M141 172v-25h13v-9h12v24h7v-38h10v-8h7v47h9v-15h11v-29h8v-11h7v-7h7v60h6v-31h7v-7h11v32h8v-44h7v-17h4v17h13v49h5v-29h13v50H141z"/>
+      <path fill="none" stroke="#c873a8" opacity=".83" stroke-width="1.1" d="M216 128h10m-10 5h10m-10 5h10m-10 5h10m-10 5h10m30-23h7m-7 5h7m-7 5h7m-7 5h7m-27 15h6m32 3h11"/>
+      <path class="chuva" fill="none" stroke="#8eb3bc" stroke-width=".9" opacity=".56" d="M220 95l-5 12m15-22l-6 12m26-6l-6 14m20-19l-5 13m29-28l-7 16m16 5l-5 13m-43 38-6 12m30-5-6 11m25-10-6 11m-77 24h23m21-2h22"/>
+      <g class="movel chuva" fill="none" stroke="#93b8c2" stroke-width=".9" opacity=".46">
+        <path d="M219 62l-6 15m25-9l-4 11m11-30l-5 13m22-7l-6 14m18 10l-5 12m23-39l-5 12m-5 33-5 12m-13-1-6 14m-28-23-6 13m-29-7-5 11m102 4-5 11">
+          <animateTransform attributeName="transform" type="translate" values="9 -22;-15 45" dur="3.8s" repeatCount="indefinite"/>
+        </path>
       </g>
-      <circle class="fixo" cx="135" r="2.6" fill="#efcf9b"/>
+      <path fill="url(#areia)" d="M0 173c27-3 43-14 63-20 22-7 48-2 66 11 25 15 59 24 119 23l51 1v13H0z"/>
+      <g fill="none" stroke="#b47b51" opacity=".76">
+        <path stroke-width="1" d="M2 174c27-3 44-15 65-21 21-6 42-2 62 11 27 17 64 25 116 24M1 179c30-2 44-13 67-20 19-6 37-4 48 1M4 185c24-2 49-17 68-20 14-2 29-1 38 3"/>
+        <path stroke-width=".65" d="M15 190c30-8 37-20 62-20m-40 20c19-10 30-15 46-15m-23 16c11-6 20-10 31-9m-11 12c9-6 18-7 28-7"/>
+      </g>
     </g>
-    <path fill="none" stroke="#ddc9a5" d="M-100-65h12m-6-6v12M104-75h10m-5-5v10M81 79h10m-5-5v10"/>
-    <circle cx="69" cy="-84" r="1.4" fill="#b45f44"/>
-    <circle cx="-106" cy="60" r="1.5" fill="#c5ac86"/>
+    <path fill="none" stroke="#638bce" stroke-width=".8" opacity=".76" d="M74 163V77l38-33h78m13 20v101M63 65l38-32m-42 33v28"/>
+    <!-- Estrutura principal, marcada como uma gravura arquitetônica. -->
+    <path fill="url(#metal)" d="M62 174V69l47-39h85l17 17v127h-20V63l-10-10h-65L83 81v93z"/>
+    <path fill="url(#hachura)" opacity=".58" d="M62 174V69l47-39h85l17 17v127h-20V63l-10-10h-65L83 81v93z"/>
+    <path fill="none" stroke="#bc8b62" stroke-width="1.2" d="M62 174V69l47-39h85l17 17v127M69 174V73l43-36h80l12 13v124"/>
+    <path fill="none" stroke="#edc795" stroke-width="1.35" d="M83 174V81l33-28h65l10 10v111"/>
+    <path fill="#25242b" stroke="#b38263" stroke-width=".8" d="M84 174V82l32-27h64l10 9v110z"/>
+    <g clip-path="url(#vao)">
+      <path fill="url(#limiar)" d="M83 53h108v122H83z"/>
+      <path fill="#7a5144" opacity=".22" d="M87 82l58 36 43-55v110l-43-39-58 40z"/>
+      <path fill="none" stroke="#90674e" stroke-width=".7" opacity=".75" d="M83 173l55-41m-30 42 36-37m21 37-15-37m34 37-30-40M84 82l55 34m51-52-36 49"/>
+      <g fill="none" stroke="#e1b685">
+        <path d="M96 166V90l25-22h52l9 9v89" opacity=".74"/>
+        <path d="M108 158v-57l20-18h39l7 7v68" opacity=".68"/>
+        <path d="M120 150v-42l15-13h27l5 5v50" opacity=".72"/>
+        <path d="M131 142v-28l10-9h16l4 4v33" opacity=".86"/>
+      </g>
+      <g fill="none" stroke="#90ac68" opacity=".65" stroke-width=".72">
+        <path d="M135 126c7-4 9-12 15-10 6 2 7 9 3 12-3 2-6-1-4-3m-8 14c-6-2-10-7-6-11 4-4 8 1 5 3m13-12c4-4 2-7 6-10"/>
+      </g>
+      <path fill="url(#luz)" d="M139 135v-18l6-6h9v24z"/>
+      <path fill="#a7aa76" opacity=".35" d="M139 135h15l22 39h-70z"/>
+      <path fill="none" stroke="#79aeac" opacity=".52" stroke-width=".8" d="M109 173q18-6 30-15t10-15m-32 29q19-8 27-20m22 20q-8-4-10-12"/>
+      <g transform="translate(140 140)" fill="#202738" stroke="#a2ad91" stroke-width=".38">
+        <circle cx="1" cy="-3.6" r="1.7"/>
+        <path d="M-2-1h5l1 7 1 4H3L1 6l-1 5h-2l.5-5-1.5 1-.5-1z"/>
+      </g>
+      <g class="movel" fill="none" stroke="#a8d59f" stroke-width="1.45">
+        <path opacity="0" d="M96 166V90l25-22h52l9 9v89">
+          <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;.15;.37;1" dur="6.4s" repeatCount="indefinite"/>
+        </path>
+        <path opacity="0" d="M108 158v-57l20-18h39l7 7v68">
+          <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.11;.26;.48;1" dur="6.4s" repeatCount="indefinite"/>
+        </path>
+        <path opacity="0" d="M120 150v-42l15-13h27l5 5v50">
+          <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;.22;.37;.59;1" dur="6.4s" repeatCount="indefinite"/>
+        </path>
+        <path opacity=".20" d="M131 142v-28l10-9h16l4 4v33">
+          <animate attributeName="opacity" values=".20;.20;1;.20;.20" keyTimes="0;.33;.48;.72;1" dur="6.4s" repeatCount="indefinite"/>
+        </path>
+      </g>
+    </g>
+    <path fill="none" stroke="#e1a477" stroke-width=".85" opacity=".72" d="M56 174h162m-155 4h146m-152 4h163m-116 4h72"/>
+    <path class="chuva" stroke="#8eb3bc" stroke-width=".75" opacity=".78" d="M221 169h26m18 5h19m-51 5h39m-25 5h18m11-17h16"/>
+    <path fill="none" stroke="#bd9f75" stroke-width=".65" opacity=".58" d="M2 194h275m-259-5v5m24-3v3m24-3v3m24-3v3m160-5v5m24-7v7"/>
   </g>
 </svg>

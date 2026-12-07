@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/EnukNogueira/EnukNogueira/raw/refs/heads/main/profile-header.svg?edicao=ficcao-cientifica" alt="Enuk Nogueira | Dados e BI. Capa animada com referências a Fundação, Recursão, Matéria Escura, Duna e Blade Runner." width="900" />
+  <img src="https://github.com/EnukNogueira/EnukNogueira/raw/refs/heads/main/profile-header.svg?edicao=travessia" alt="Enuk Nogueira | Dados e BI. Capa animada com um portal entre dunas e uma cidade chuvosa." width="900" />
 </p>
 
 Estudo Big Data e Inteligência Analítica na PUCPR e busco estágio em **Análise de Dados ou BI**. Trabalho nos meus projetos com Python, SQL e Power BI.
