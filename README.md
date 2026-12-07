@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/EnukNogueira/EnukNogueira/raw/5a546107690fc2096e324a7220e065917b83009f/profile-header.svg" alt="Enuk Nogueira | Dados e BI" width="900" />
+  <img src="https://github.com/EnukNogueira/EnukNogueira/raw/refs/heads/main/profile-header.svg?edicao=ficcao-cientifica" alt="Enuk Nogueira | Dados e BI. Capa animada com referências a Fundação, Recursão, Matéria Escura, Duna e Blade Runner." width="900" />
 </p>
 
 Estudo Big Data e Inteligência Analítica na PUCPR e busco estágio em **Análise de Dados ou BI**. Trabalho nos meus projetos com Python, SQL e Power BI.

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="288" viewBox="0 0 900 288" role="img" aria-labelledby="nome legenda">
   <title id="nome">Enuk Nogueira, portfólio de dados</title>
-  <desc id="legenda">Capa preta com letras em marfim e gravura de um planeta com anéis em cobre. Um ponto percorre a órbita lentamente.</desc>
+  <desc id="legenda">Letras em marfim e um planeta gravado em cobre sobre fundo transparente. A composição traz um mapa estelar de Fundação, molduras de Recursão, uma porta de Matéria Escura, as dunas de Arrakis e a cidade chuvosa de Blade Runner. Um ponto percorre a órbita lentamente.</desc>
   <defs>
     <clipPath id="disco"><circle r="64"/></clipPath>
     <pattern id="trama" width="4" height="4" patternUnits="userSpaceOnUse">
@@ -9,25 +9,50 @@
   </defs>
   <style>
     .fixo { display: none; }
+    @media (prefers-color-scheme: light) {
+      .titulo { fill: #33251d; }
+      .rotulo { fill: #574235; }
+      .mapa { stroke: #705344; opacity: .67; }
+      .cidade { fill: #493d39; }
+      .chuva { stroke: #496774; }
+      .colofao { fill: #5e493a; }
+    }
     @media (prefers-reduced-motion: reduce) { .movel { display: none; } .fixo { display: inline; } }
   </style>
-  <path fill="#0d0c0b" d="M0 0h900v288H0z"/>
   <path fill="none" stroke="#5b5043" d="M42 47.5h815m-815 191h815"/>
   <path fill="#b45f44" d="M42 47h47v2H42z"/>
-  <g fill="#e9ddc1" font-family="'Arial Black', 'DejaVu Sans', sans-serif" font-weight="900">
+  <g class="titulo" fill="#e9ddc1" font-family="'Arial Black', 'DejaVu Sans', sans-serif" font-weight="900">
     <text x="38" y="131" font-size="92" textLength="294" lengthAdjust="spacingAndGlyphs">ENUK</text>
     <text x="38" y="220" font-size="101" textLength="503" lengthAdjust="spacingAndGlyphs">NOGUEIRA</text>
   </g>
   <g font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="3.3">
-    <text x="42" y="34" fill="#c4b8a1">PORTFÓLIO</text>
-    <text x="42" y="263" fill="#d4c9b0">ANÁLISE DE DADOS E BI</text>
+    <text class="rotulo" x="42" y="34" fill="#c4b8a1">PORTFÓLIO</text>
+    <text class="rotulo" x="42" y="263" fill="#d4c9b0">ANÁLISE DE DADOS E BI</text>
   </g>
+  <text class="colofao" x="857" y="263" text-anchor="end" fill="#b7a58f"
+        font-family="system-ui, sans-serif" font-size="10" letter-spacing="1">FUNDAÇÃO · RECURSÃO · MATÉRIA ESCURA · DUNA · BLADE RUNNER</text>
   <g transform="translate(712 144)">
-    <g fill="none" stroke="#a69780" stroke-width=".75" opacity=".44"><path d="M0.0 -107.0L0.0 -123.0"/><path d="M12.8 -97.2L13.6 -103.1"/><path d="M25.4 -94.7L26.9 -100.5"/><path d="M37.5 -90.5L39.8 -96.1"/><path d="M49.0 -84.9L57.0 -98.7"/><path d="M65.1 -84.9L68.8 -89.6"/><path d="M69.3 -69.3L73.5 -73.5"/><path d="M77.7 -59.7L82.5 -63.3"/><path d="M84.9 -49.0L98.7 -57.0"/><path d="M90.5 -37.5L96.1 -39.8"/><path d="M103.4 -27.7L109.1 -29.2"/><path d="M97.2 -12.8L103.1 -13.6"/><path d="M98.0 0.0L114.0 0.0"/><path d="M97.2 12.8L103.1 13.6"/><path d="M94.7 25.4L100.5 26.9"/><path d="M98.9 40.9L104.4 43.2"/><path d="M84.9 49.0L98.7 57.0"/><path d="M77.7 59.7L82.5 63.3"/><path d="M69.3 69.3L73.5 73.5"/><path d="M59.7 77.7L63.3 82.5"/><path d="M53.5 92.7L61.5 106.5"/><path d="M37.5 90.5L39.8 96.1"/><path d="M25.4 94.7L26.9 100.5"/><path d="M12.8 97.2L13.6 103.1"/><path d="M0.0 98.0L0.0 114.0"/><path d="M-14.0 106.1L-14.7 112.0"/><path d="M-25.4 94.7L-26.9 100.5"/><path d="M-37.5 90.5L-39.8 96.1"/><path d="M-49.0 84.9L-57.0 98.7"/><path d="M-59.7 77.7L-63.3 82.5"/><path d="M-75.7 75.7L-79.9 79.9"/><path d="M-77.7 59.7L-82.5 63.3"/><path d="M-84.9 49.0L-98.7 57.0"/><path d="M-90.5 37.5L-96.1 39.8"/><path d="M-94.7 25.4L-100.5 26.9"/><path d="M-106.1 14.0L-112.0 14.7"/><path d="M-98.0 0.0L-114.0 0.0"/><path d="M-97.2 -12.8L-103.1 -13.6"/><path d="M-94.7 -25.4L-100.5 -26.9"/><path d="M-90.5 -37.5L-96.1 -39.8"/><path d="M-92.7 -53.5L-106.5 -61.5"/><path d="M-77.7 -59.7L-82.5 -63.3"/><path d="M-69.3 -69.3L-73.5 -73.5"/><path d="M-59.7 -77.7L-63.3 -82.5"/><path d="M-49.0 -84.9L-57.0 -98.7"/><path d="M-40.9 -98.9L-43.2 -104.4"/><path d="M-25.4 -94.7L-26.9 -100.5"/><path d="M-12.8 -97.2L-13.6 -103.1"/></g>
+    <!-- Blade Runner: a cidade e a chuva ficam abaixo do mapa estelar. -->
+    <g transform="translate(0 83)">
+      <path class="cidade" fill="#76685f" opacity=".40"
+            d="M-143 4v-11h8v9h5v-16h7v-5h8v21h5v-9h7v9h7v-26h5v-9h10v9h5V3h8v-12h12V3h6v-6h10v7h8v-10H7V4h18v-8h17v8h11v-17h9V4h5v-29h9v-7h5v7h5V4h7v-17h9V4h6v-21h7v-6h12V4h5v-10h6V4z"/>
+      <path fill="none" stroke="#cf7952" stroke-width="1.2" opacity=".88"
+            d="M-119-14h2m28-9h3m-3 4h3m-3 4h3m159-7h4m-4 4h4m-4 4h4m39-1h3"/>
+      <path class="chuva" fill="none" stroke="#83adba" stroke-width=".75" opacity=".52"
+            d="M-138-27l-3 8m15-15l-2 5m34-15l-2 5m208-6l-4 10m17-10l-3 9m18 0l-2 5M-138 7h18m231 0h21m-56 3h12"/>
+    </g>
+    <!-- Recursão: uma moldura volta sobre si mesma. Matéria Escura: a última porta escura. -->
+    <g transform="translate(-112 -55) rotate(-12)">
+      <path fill="none" stroke="#bc9572" stroke-width=".85" opacity=".85" d="M0 29V0h25v29M4 27V4h17v23M8 26V8h9v18"/>
+      <path d="M11 12h4v13h-4z" fill="#29252a" stroke="#92a6ad" stroke-width=".7"/>
+      <path d="M12.4 18.5h1" stroke="#efcf9b" stroke-width=".85"/>
+    </g>
+    <g class="mapa" fill="none" stroke="#a69780" stroke-width=".75" opacity=".56"><path d="M0.0 -107.0L0.0 -123.0"/><path d="M12.8 -97.2L13.6 -103.1"/><path d="M25.4 -94.7L26.9 -100.5"/><path d="M37.5 -90.5L39.8 -96.1"/><path d="M49.0 -84.9L57.0 -98.7"/><path d="M65.1 -84.9L68.8 -89.6"/><path d="M69.3 -69.3L73.5 -73.5"/><path d="M77.7 -59.7L82.5 -63.3"/><path d="M84.9 -49.0L98.7 -57.0"/><path d="M90.5 -37.5L96.1 -39.8"/><path d="M103.4 -27.7L109.1 -29.2"/><path d="M97.2 -12.8L103.1 -13.6"/><path d="M98.0 0.0L114.0 0.0"/><path d="M97.2 12.8L103.1 13.6"/><path d="M94.7 25.4L100.5 26.9"/><path d="M98.9 40.9L104.4 43.2"/><path d="M84.9 49.0L98.7 57.0"/><path d="M77.7 59.7L82.5 63.3"/><path d="M69.3 69.3L73.5 73.5"/><path d="M59.7 77.7L63.3 82.5"/><path d="M53.5 92.7L61.5 106.5"/><path d="M37.5 90.5L39.8 96.1"/><path d="M25.4 94.7L26.9 100.5"/><path d="M12.8 97.2L13.6 103.1"/><path d="M0.0 98.0L0.0 114.0"/><path d="M-14.0 106.1L-14.7 112.0"/><path d="M-25.4 94.7L-26.9 100.5"/><path d="M-37.5 90.5L-39.8 96.1"/><path d="M-49.0 84.9L-57.0 98.7"/><path d="M-59.7 77.7L-63.3 82.5"/><path d="M-75.7 75.7L-79.9 79.9"/><path d="M-77.7 59.7L-82.5 63.3"/><path d="M-84.9 49.0L-98.7 57.0"/><path d="M-90.5 37.5L-96.1 39.8"/><path d="M-94.7 25.4L-100.5 26.9"/><path d="M-106.1 14.0L-112.0 14.7"/><path d="M-98.0 0.0L-114.0 0.0"/><path d="M-97.2 -12.8L-103.1 -13.6"/><path d="M-94.7 -25.4L-100.5 -26.9"/><path d="M-90.5 -37.5L-96.1 -39.8"/><path d="M-92.7 -53.5L-106.5 -61.5"/><path d="M-77.7 -59.7L-82.5 -63.3"/><path d="M-69.3 -69.3L-73.5 -73.5"/><path d="M-59.7 -77.7L-63.3 -82.5"/><path d="M-49.0 -84.9L-57.0 -98.7"/><path d="M-40.9 -98.9L-43.2 -104.4"/><path d="M-25.4 -94.7L-26.9 -100.5"/><path d="M-12.8 -97.2L-13.6 -103.1"/></g>
     <g transform="rotate(-26)" fill="none">
       <ellipse rx="135" ry="36" stroke="#896b53" stroke-width="1.1"/>
       <ellipse rx="122" ry="30" stroke="#b45f44" stroke-width=".8" opacity=".7"/>
     </g>
+    <!-- Fundação: escala radial. Duna: o disco de Arrakis em linhas de gravura. -->
     <circle r="64" fill="#d5c4a1"/>
     <g clip-path="url(#disco)">
       <path fill="#aa553e" d="M-72-34Q-19-46 39-28T77-13l-1 14Q44-12 2-19T-74-13zm2 54Q-20 9 25 21t51 13v21Q44 41 9 38t-77 7z"/>
@@ -36,6 +61,8 @@
       <path fill="url(#trama)" d="M42-66a72 72 0 0 1-64 131h87V-66z"/>
       <path fill="#211913" opacity=".37" d="M44-64c28 53-4 107-63 129h88V-65z"/>
       <path fill="none" stroke="#f1e0b8" stroke-opacity=".46" d="M-68-12q35-13 74-6t59 16M-62 37q33-11 63-4t63 20"/>
+      <path fill="#a76a46" opacity=".77" d="M-65 36q25 1 43-15 11-9 32-2-16 0-31 12-19 16-44 17zm24 29q23-15 49-20 27-5 53-20l5 30V67z"/>
+      <path fill="none" stroke="#f3db9e" opacity=".8" stroke-width="1.05" d="M-62 37q23 4 42-12 14-12 30-6m-68 27q25 0 43-15 11-9 23-10m-53 39q20-11 43-15 23-4 47-14m-35 24q26-5 46-17"/>
     </g>
     <circle r="64" fill="none" stroke="#e4d4af" stroke-width="1"/>
     <g transform="rotate(-26)">
