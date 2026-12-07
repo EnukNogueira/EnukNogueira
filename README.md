@@ -1,4 +1,6 @@
-# Enuk Nogueira
+<p align="center">
+  <img src="./profile-header.svg" alt="Enuk Nogueira | Dados e BI" width="840" />
+</p>
 
 Estudo Big Data e Inteligência Analítica na PUCPR e busco estágio em **Análise de Dados ou BI**. Trabalho nos meus projetos com Python, SQL e Power BI.
 
